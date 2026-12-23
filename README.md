@@ -42,7 +42,7 @@ Your hotbar needs a rail and a TNT minecart. Crossbow carting also needs flint a
 
 ## Versions
 
-Each Minecraft version has its own branch: `1.21.11`, `26.1`, `26.2`, `26.3`, `26.4`.
+Each Minecraft version has its own folder here and its own branch: `1.0.0-1.21.11`, `1.0.0-26.1`, `1.0.0-26.2`, `1.0.0-26.3`, `1.0.0-26.4`.
 
 ## Requirements
 
@@ -50,7 +50,7 @@ Fabric Loader, Fabric API and Cloth Config for your Minecraft version. Mod Menu 
 
 ## Building
 
-Switch to the branch for your version, then run:
+Open the folder or branch for your version, then run the following (or `build.bat` on `main` to build them all):
 
 ```
 gradlew build
