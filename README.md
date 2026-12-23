@@ -1,0 +1,51 @@
+# Better Carting
+
+**A new beginning.** A client-side Fabric mod for TNT minecart carting, with bow and crossbow.
+
+**Minecraft 26.1** · Fabric · Client-side · v1.0.0
+
+Check a server's rules before using it there.
+
+## Features
+
+- **Bow carting**: shoot while looking down, and a rail and TNT minecart are placed where the arrow will land
+- **Auto Release**: releases the bow for you after a set number of ticks
+- **Crossbow carting**: with a loaded crossbow, right-click or press the crossbow key to place rail, TNT minecart and fire, then shoot
+- **Smooth aim** with adjustable speed and smoothing
+- **Interruption**: look away or switch hotbar slot to cancel (both off by default)
+- **Config screen** (Mod Menu) and clickable `/bettercarting` status
+
+Your hotbar needs a rail and a TNT minecart. Crossbow carting also needs flint and steel.
+
+## Keybinds
+
+| Action | Default |
+| --- | --- |
+| Toggle Better Carting | G |
+| Crossbow cart | H |
+
+## Commands
+
+`/bettercarting` (alias `/bc`)
+
+| Command | What it does |
+| --- | --- |
+| `status` | Clickable status screen |
+| `menu` | Opens the config screen |
+| `toggle`, `messages` | Mod on/off, status messages on/off |
+| `bow`, `autorelease`, `crossbow` | Feature on/off |
+| `aiminterrupt`, `hotbarinterrupt` | Interruption on/off |
+| `bowdelay`, `crossdelay`, `delay <0-5>` | Place delay in ticks |
+| `releaseticks <4-20>` | Bow release time |
+| `aimspeed <10-100>` | Aim speed |
+| `smoothing <0.05-1>` | Aim smoothing |
+
+## Requirements
+
+Minecraft 26.1 · Fabric Loader 0.20.1+ · Fabric API · Cloth Config · Java 25+ · Mod Menu (optional)
+
+## Building
+
+```
+gradlew build
+```
